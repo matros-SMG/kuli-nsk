@@ -12,7 +12,7 @@
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
   const canvas = renderer.domElement;
   canvas.setAttribute("role", "img");
-  canvas.setAttribute("aria-label", "Вращающееся кольцо с десертами Кули");
+  canvas.setAttribute("aria-label", "Вращающееся кольцо с десертами Kooly");
   box.appendChild(canvas);
 
   const scene = new T.Scene();

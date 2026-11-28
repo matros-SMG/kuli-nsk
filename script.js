@@ -57,7 +57,7 @@
 
   // ---- сообщение ----
   function buildMessage() {
-    const lines = ["Здравствуйте! Хочу заказать в Кули:"];
+    const lines = ["Здравствуйте! Хочу заказать в Kooly:"];
     let total = 0;
     CATALOG.forEach((p) => {
       const q = cart[p.id];
